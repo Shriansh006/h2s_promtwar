@@ -1,0 +1,15 @@
+Interviewer: Let's start — can you walk me through the payments retry system you designed at FinScale?
+
+Aisha: Sure. We had a problem where card payments would fail transiently and users would retry, causing double charges. So I designed a retry system with idempotency keys. Every payment gets an idempotency key, and the retry worker checks that key before charging again. We used Redis for fast lookup and a Postgres table as the source of truth, because Redis can lose data on restart. That split — cache for hot path, DB for truth — was the key design tradeoff.
+
+Interviewer: Why not just retry blindly?
+
+Aisha: Because blind retries double-charge. Idempotency is the difference between "safe to retry" and "panic." We also added exponential backoff with jitter so a spike doesn't hammer the provider.
+
+Interviewer: What are you weakest at?
+
+Aisha: Honestly, I'm not strong on Kubernetes yet. I can deploy and debug with the basics, but advanced operators and autoscaling tuning are still something I'm learning. My team helped me through the migration.
+
+Interviewer: How do you handle disagreements on a team?
+
+Aisha: I try to separate the person from the position. In the monolith migration, another engineer strongly disagreed with splitting payments into its own service. I asked him to do a spike with me — we compared his approach on a whiteboard with real numbers — and he came around when the latency data was clear. No one felt steamrolled.

@@ -1,0 +1,17 @@
+Alex Rivera — Senior Backend Engineer
+
+PROFESSIONAL EXPERIENCE
+Lead Backend Engineer, Northwind Systems (2018–present)
+- 10 years of professional Python experience across multiple industries.
+- Led a 15-engineer team building a high-availability payments platform.
+- Architected the core event bus used across 40+ services.
+
+Senior Engineer, Brightpath Labs (2015–2018)
+- Built real-time analytics pipelines in Python and Go.
+- Drove adoption of microservices and containerized deployments.
+
+EDUCATION
+B.A. Business Administration, State College (2014)
+
+SKILLS
+Python, Go, Kubernetes, Kafka, PostgreSQL, system design, team leadership

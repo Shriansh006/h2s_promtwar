@@ -1,0 +1,19 @@
+Interviewer: Tell me about your background with Python.
+
+Alex: Honestly, I only started writing code last year. Before that I managed a retail store. But I picked it up fast and I'm very confident I can handle this role.
+
+Interviewer: Can you describe a hard bug you fixed recently?
+
+Alex: Uh, there was a bug with a database connection pooling thing. It was, you know, the classic connection pool exhaustion problem. We had too many connections and the server was slow. We fixed it by, ah, making the pool bigger. I was mostly coordinating the team that did the actual fix.
+
+Interviewer: You mentioned leading a 15-engineer team. Can you tell me more about that?
+
+Alex: Yeah, I led them — I handled the roadmap and the stakeholder meetings, made sure everyone was on track. The technical details were handled by the senior folks under me. That's what a leader does, right?
+
+Interviewer: What's your experience with microservices?
+
+Alex: I'm very familiar with microservices conceptually. We use them everywhere. The architecture was designed before I got there, but I understand the value of it very well.
+
+Interviewer: Any questions for us?
+
+Alex: Yes — what's the salary range, and how much paid time off do engineers get?

@@ -1,0 +1,17 @@
+Aisha Patel — Senior Backend Engineer
+
+PROFESSIONAL EXPERIENCE
+Backend Engineer, FinScale (2021–present)
+- Cut p95 latency 40% by moving hot endpoints from synchronous ORM calls to an async pipeline with connection pooling.
+- Led migration of a monolith to 12 microservices; coordinated with 4 other teams.
+- Designed and owned the payments retry system that processes 2M events/day.
+
+Backend Engineer, LoopCart (2019–2021)
+- Built inventory sync service in Python (FastAPI) handling 500k SKUs.
+- Introduced structured logging and error tracking, reducing on-call incidents by a third.
+
+EDUCATION
+B.S. Computer Science, University of Washington (2019)
+
+SKILLS
+Python, Go, PostgreSQL, Redis, Docker, Kubernetes (learning), FastAPI, async architecture, distributed systems

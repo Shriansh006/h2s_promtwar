@@ -1,0 +1,24 @@
+---
+import Layout from "../layouts/Layout.astro";
+import DebateConsole from "../components/DebateConsole.tsx";
+---
+
+<Layout title="PromptWar — Hiring Debate Council">
+  <DebateConsole
+    client:only="react"
+    samples={[
+      {
+        id: "gold",
+        name: "Aisha Patel · Senior Backend Engineer",
+        resume: await import("../data/samples/gold/resume.txt?raw").then((m) => m.default),
+        transcript: await import("../data/samples/gold/transcript.txt?raw").then((m) => m.default),
+      },
+      {
+        id: "redflag",
+        name: "Alex Rivera · Senior Backend Engineer",
+        resume: await import("../data/samples/redflag/resume.txt?raw").then((m) => m.default),
+        transcript: await import("../data/samples/redflag/transcript.txt?raw").then((m) => m.default),
+      },
+    ]}
+  />
+</Layout>
